@@ -1,0 +1,42 @@
+# Useful ansi escape sequences for formatting
+# https://en.wikipedia.org/wiki/ANSI_escape_code
+
+:set ansi_escape "\e["
+
+:set ansi_reset "${ansi_escape}0m"
+
+:set ansi_fg_black "${ansi_escape}30m"
+:set ansi_fg_red "${ansi_escape}31m"
+:set ansi_fg_green "${ansi_escape}32m"
+:set ansi_fg_yellow "${ansi_escape}33m"
+:set ansi_fg_blue "${ansi_escape}34m"
+:set ansi_fg_magenta "${ansi_escape}35m"
+:set ansi_fg_cyan "${ansi_escape}36m"
+:set ansi_fg_white "${ansi_escape}37m"
+
+:set ansi_fg_bright_black "${ansi_escape}90m"
+:set ansi_fg_bright_red "${ansi_escape}91m"
+:set ansi_fg_bright_green "${ansi_escape}92m"
+:set ansi_fg_bright_yellow "${ansi_escape}93m"
+:set ansi_fg_bright_blue "${ansi_escape}94m"
+:set ansi_fg_bright_magenta "${ansi_escape}95m"
+:set ansi_fg_bright_cyan "${ansi_escape}96m"
+:set ansi_fg_bright_white "${ansi_escape}97m"
+
+:set ansi_bg_black "${ansi_escape}40m"
+:set ansi_bg_red "${ansi_escape}41m"
+:set ansi_bg_green "${ansi_escape}42m"
+:set ansi_bg_yellow "${ansi_escape}43m"
+:set ansi_bg_blue "${ansi_escape}44m"
+:set ansi_bg_magenta "${ansi_escape}45m"
+:set ansi_bg_cyan "${ansi_escape}46m"
+:set ansi_bg_white "${ansi_escape}47m"
+
+:set ansi_bg_bright_black "${ansi_escape}100m"
+:set ansi_bg_bright_red "${ansi_escape}101m"
+:set ansi_bg_bright_green "${ansi_escape}102m"
+:set ansi_bg_bright_yellow "${ansi_escape}103m"
+:set ansi_bg_bright_blue "${ansi_escape}104m"
+:set ansi_bg_bright_magenta "${ansi_escape}105m"
+:set ansi_bg_bright_cyan "${ansi_escape}106m"
+:set ansi_bg_bright_white "${ansi_escape}107m"
