@@ -1,0 +1,46 @@
+# Smart logging for your scripts.
+# Optionally depends on <ansi> for colorful output.
+
+:define log {
+	:require $message
+
+	:if ${TOMEFILE_SECTION:length} == 0 {
+		printf "${ansi_fg_bright_cyan?}==>${ansi_reset?} %s" $message
+	}
+	:else {
+		printf "${ansi_fg_bright_blue?} ->${ansi_reset?} %s" $message
+	}
+}
+
+:define warn {
+	:require $message
+
+	:if ${TOMEFILE_SECTION:length} == 0 {
+		printf "${ansi_fg_bright_yellow?}==> WARNING:${ansi_reset?} %s" $message
+	}
+	:else {
+		printf "${ansi_fg_bright_yellow?} -> WARNING:${ansi_reset?} %s" $message
+	}
+}
+
+:define error {
+	:require $message
+
+	:if ${TOMEFILE_SECTION:length} == 0 {
+		printf "${ansi_fg_bright_red?}==> ERROR:${ansi_reset?} %s" $message
+	}
+	:else {
+		printf "${ansi_fg_bright_red?} -> ERROR:${ansi_reset?} %s" $message
+	}
+}
+
+:define pass {
+	:require $message
+
+	:if ${TOMEFILE_SECTION:length} == 0 {
+		printf "${ansi_fg_bright_green?}==> PASS:${ansi_reset?} %s" $message
+	}
+	:else {
+		printf "${ansi_fg_bright_green?} -> PASS:${ansi_reset?} %s" $message
+	}
+}
